@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-04T09:23:41.974Z",
+  "lastUpdated": "2026-12-04T20:05:34.867Z",
   "analytics": {
     "pageViews": {
-      "total": 219362,
-      "trend": 98.9,
+      "total": 219911,
+      "trend": 99.4,
       "daily": [
         {
           "date": "2026-11-04",
@@ -123,7 +123,11 @@
         },
         {
           "date": "2026-12-03",
-          "views": 1387
+          "views": 1468
+        },
+        {
+          "date": "2026-12-04",
+          "views": 468
         }
       ],
       "daily3Months": [
@@ -485,7 +489,11 @@
         },
         {
           "date": "2026-12-03",
-          "views": 1387
+          "views": 1468
+        },
+        {
+          "date": "2026-12-04",
+          "views": 468
         }
       ]
     },
@@ -496,8 +504,8 @@
         "pages": [
           {
             "page": "/cloud/management-api-reference/index.html",
-            "views": 512,
-            "avgTime": "1:42"
+            "views": 521,
+            "avgTime": "1:43"
           },
           {
             "page": "/cloud/search/search-request-params.html",
@@ -506,18 +514,18 @@
           },
           {
             "page": "/cloud/get-started/create-account.html",
-            "views": 128,
-            "avgTime": "1:15"
+            "views": 129,
+            "avgTime": "1:14"
+          },
+          {
+            "page": "/cloud/release-notes/release-notes.html",
+            "views": 123,
+            "avgTime": "2:54"
           },
           {
             "page": "/cloud/security/security.html",
             "views": 123,
             "avgTime": "0:50"
-          },
-          {
-            "page": "/cloud/n1ql/n1ql-manage/query-settings.html",
-            "views": 121,
-            "avgTime": "0:40"
           }
         ]
       },
@@ -558,13 +566,13 @@
         "pages": [
           {
             "page": "/ai/get-started/intro.html",
-            "views": 217,
-            "avgTime": "1:05"
+            "views": 227,
+            "avgTime": "1:04"
           },
           {
             "page": "/ai/build/vectorization-service/data-processing.html",
-            "views": 61,
-            "avgTime": "1:48"
+            "views": 63,
+            "avgTime": "1:45"
           },
           {
             "page": "/ai/build/integrate-agent-with-catalog.html",
@@ -589,12 +597,12 @@
         "pages": [
           {
             "page": "/server/current/release-notes/relnotes.html",
-            "views": 711,
-            "avgTime": "4:55"
+            "views": 725,
+            "avgTime": "4:50"
           },
           {
             "page": "/server/current/install/install-ports.html",
-            "views": 396,
+            "views": 398,
             "avgTime": "2:11"
           },
           {
@@ -604,8 +612,8 @@
           },
           {
             "page": "/server/current/install/upgrade.html",
-            "views": 310,
-            "avgTime": "2:12"
+            "views": 317,
+            "avgTime": "2:09"
           },
           {
             "page": "/server/current/n1ql/n1ql-manage/query-settings.html",
@@ -620,12 +628,12 @@
         "pages": [
           {
             "page": "/operator/current/resource/couchbasecluster.html",
-            "views": 538,
-            "avgTime": "0:48"
+            "views": 539,
+            "avgTime": "0:50"
           },
           {
             "page": "/operator/current/overview.html",
-            "views": 150,
+            "views": 151,
             "avgTime": "1:07"
           },
           {
@@ -772,35 +780,35 @@
     ],
     "searchTerms": [],
     "userMetrics": {
-      "uniqueVisitors": 163300,
-      "avgSessionDuration": "0:55",
-      "avgSessionDurationTrend": "-34.9",
+      "uniqueVisitors": 163382,
+      "avgSessionDuration": "0:56",
+      "avgSessionDurationTrend": "-34.6",
       "bounceRate": "0.1"
     },
     "trafficSources": [
       {
         "source": "Referral",
-        "sessions": 143907,
+        "sessions": 143931,
         "percentage": 82
       },
       {
         "source": "Direct",
-        "sessions": 21882,
-        "percentage": 12
+        "sessions": 22022,
+        "percentage": 13
       },
       {
         "source": "Organic Search",
-        "sessions": 7479,
+        "sessions": 7608,
         "percentage": 4
       },
       {
         "source": "Unassigned",
-        "sessions": 2112,
+        "sessions": 2143,
         "percentage": 1
       },
       {
         "source": "AI Assistant",
-        "sessions": 365,
+        "sessions": 375,
         "percentage": 0
       }
     ],
@@ -808,7 +816,7 @@
       {
         "path": "cloud",
         "displayPath": "/cloud/",
-        "totalViews": 12687,
+        "totalViews": 12752,
         "bounceRate": "0.1",
         "avgSessionDuration": "1:17",
         "trafficBalance": {
@@ -830,20 +838,20 @@
       {
         "path": "ai",
         "displayPath": "/ai/",
-        "totalViews": 1014,
+        "totalViews": 1027,
         "bounceRate": "0.2",
-        "avgSessionDuration": "1:31",
+        "avgSessionDuration": "1:30",
         "trafficBalance": {
           "direct": 14,
-          "search": 32
+          "search": 33
         }
       },
       {
         "path": "server",
         "displayPath": "/server/",
-        "totalViews": 70259,
+        "totalViews": 70490,
         "bounceRate": "0.1",
-        "avgSessionDuration": "1:06",
+        "avgSessionDuration": "1:07",
         "trafficBalance": {
           "direct": 10,
           "search": 7
@@ -852,7 +860,7 @@
       {
         "path": "operator",
         "displayPath": "/operator/",
-        "totalViews": 12703,
+        "totalViews": 12732,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:49",
         "trafficBalance": {
@@ -874,7 +882,7 @@
       {
         "path": "couchbase lite",
         "displayPath": "/couchbase-lite/",
-        "totalViews": 19773,
+        "totalViews": 19785,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:47",
         "trafficBalance": {
@@ -885,7 +893,7 @@
       {
         "path": "sync gateway",
         "displayPath": "/sync-gateway/",
-        "totalViews": 10651,
+        "totalViews": 10675,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:51",
         "trafficBalance": {
@@ -908,7 +916,7 @@
     "sdkComparison": [
       {
         "displayPath": "/dotnet-sdk/",
-        "totalViews": 3605,
+        "totalViews": 3615,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:52",
         "trafficBalance": {
@@ -928,17 +936,17 @@
       },
       {
         "displayPath": "/c-sdk/",
-        "totalViews": 1197,
+        "totalViews": 1199,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:49",
         "trafficBalance": {
           "direct": 7,
-          "search": 10
+          "search": 11
         }
       },
       {
         "displayPath": "/cxx-sdk/",
-        "totalViews": 2142,
+        "totalViews": 2143,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:42",
         "trafficBalance": {
@@ -948,37 +956,37 @@
       },
       {
         "displayPath": "/go-sdk/",
-        "totalViews": 0,
-        "bounceRate": 0,
-        "avgSessionDuration": "0:00",
+        "totalViews": 2892,
+        "bounceRate": "0.1",
+        "avgSessionDuration": "0:52",
         "trafficBalance": {
-          "direct": 0,
-          "search": 0
+          "direct": 11,
+          "search": 3
         }
       },
       {
         "displayPath": "/java-sdk/",
-        "totalViews": 5801,
+        "totalViews": 5826,
         "bounceRate": "0.1",
-        "avgSessionDuration": "1:02",
+        "avgSessionDuration": "1:03",
         "trafficBalance": {
-          "direct": 7,
+          "direct": 8,
           "search": 9
         }
       },
       {
         "displayPath": "/quarkus-extension/",
-        "totalViews": 0,
-        "bounceRate": 0,
-        "avgSessionDuration": "0:00",
+        "totalViews": 104,
+        "bounceRate": "0.1",
+        "avgSessionDuration": "0:49",
         "trafficBalance": {
-          "direct": 0,
-          "search": 0
+          "direct": 62,
+          "search": 12
         }
       },
       {
         "displayPath": "/kotlin-sdk/",
-        "totalViews": 2058,
+        "totalViews": 2059,
         "bounceRate": "0.0",
         "avgSessionDuration": "0:38",
         "trafficBalance": {
@@ -988,7 +996,7 @@
       },
       {
         "displayPath": "/nodejs-sdk/",
-        "totalViews": 3147,
+        "totalViews": 3150,
         "bounceRate": "0.1",
         "avgSessionDuration": "0:41",
         "trafficBalance": {
@@ -1008,12 +1016,12 @@
       },
       {
         "displayPath": "/python-sdk/",
-        "totalViews": 3064,
-        "bounceRate": "0.1",
-        "avgSessionDuration": "0:44",
+        "totalViews": 0,
+        "bounceRate": 0,
+        "avgSessionDuration": "0:00",
         "trafficBalance": {
-          "direct": 12,
-          "search": 3
+          "direct": 0,
+          "search": 0
         }
       },
       {
@@ -1028,22 +1036,22 @@
       },
       {
         "displayPath": "/rust-sdk/",
-        "totalViews": 600,
+        "totalViews": 602,
         "bounceRate": "0.0",
         "avgSessionDuration": "0:46",
         "trafficBalance": {
           "direct": 15,
-          "search": 3
+          "search": 4
         }
       },
       {
         "displayPath": "/scala-sdk/",
-        "totalViews": 3010,
-        "bounceRate": "0.1",
-        "avgSessionDuration": "0:46",
+        "totalViews": 0,
+        "bounceRate": 0,
+        "avgSessionDuration": "0:00",
         "trafficBalance": {
-          "direct": 7,
-          "search": 1
+          "direct": 0,
+          "search": 0
         }
       }
     ]
@@ -1149,437 +1157,437 @@
     ]
   },
   "trends": {
-    "lastUpdated": "2026-12-04T09:23:33.452Z",
+    "lastUpdated": "2026-12-04T20:05:28.614Z",
     "interestOverTime": [
       {
-        "date": "1764926613.428",
+        "date": "1764965128.603",
         "formattedTime": "Dec 5, 25",
         "nosql": 34,
-        "documentorienteddatabase": 35,
-        "clouddatabase": 36,
-        "couchbaseserver": 40
+        "documentorienteddatabase": 38,
+        "clouddatabase": 39,
+        "couchbaseserver": 43
       },
       {
-        "date": "1765531413.428",
+        "date": "1765569928.603",
         "formattedTime": "Dec 12, 25",
-        "nosql": 42,
-        "documentorienteddatabase": 44,
-        "clouddatabase": 44,
-        "couchbaseserver": 45
-      },
-      {
-        "date": "1766136213.428",
-        "formattedTime": "Dec 19, 25",
-        "nosql": 45,
-        "documentorienteddatabase": 42,
-        "clouddatabase": 45,
-        "couchbaseserver": 46
-      },
-      {
-        "date": "1766741013.428",
-        "formattedTime": "Dec 26, 25",
-        "nosql": 43,
-        "documentorienteddatabase": 47,
-        "clouddatabase": 44,
-        "couchbaseserver": 46
-      },
-      {
-        "date": "1767345813.428",
-        "formattedTime": "Jan 2, 26",
-        "nosql": 53,
-        "documentorienteddatabase": 49,
-        "clouddatabase": 54,
-        "couchbaseserver": 56
-      },
-      {
-        "date": "1767950613.428",
-        "formattedTime": "Jan 9, 26",
-        "nosql": 59,
-        "documentorienteddatabase": 59,
-        "clouddatabase": 57,
-        "couchbaseserver": 59
-      },
-      {
-        "date": "1768555413.428",
-        "formattedTime": "Jan 16, 26",
-        "nosql": 60,
-        "documentorienteddatabase": 62,
-        "clouddatabase": 60,
-        "couchbaseserver": 60
-      },
-      {
-        "date": "1769160213.428",
-        "formattedTime": "Jan 23, 26",
-        "nosql": 66,
-        "documentorienteddatabase": 60,
-        "clouddatabase": 60,
-        "couchbaseserver": 65
-      },
-      {
-        "date": "1769765013.428",
-        "formattedTime": "Jan 30, 26",
-        "nosql": 69,
-        "documentorienteddatabase": 70,
-        "clouddatabase": 68,
-        "couchbaseserver": 62
-      },
-      {
-        "date": "1770369813.428",
-        "formattedTime": "Feb 6, 26",
-        "nosql": 68,
-        "documentorienteddatabase": 65,
-        "clouddatabase": 65,
-        "couchbaseserver": 65
-      },
-      {
-        "date": "1770974613.428",
-        "formattedTime": "Feb 13, 26",
-        "nosql": 70,
-        "documentorienteddatabase": 74,
-        "clouddatabase": 72,
-        "couchbaseserver": 71
-      },
-      {
-        "date": "1771579413.428",
-        "formattedTime": "Feb 20, 26",
-        "nosql": 78,
-        "documentorienteddatabase": 75,
-        "clouddatabase": 76,
-        "couchbaseserver": 75
-      },
-      {
-        "date": "1772184213.428",
-        "formattedTime": "Feb 27, 26",
-        "nosql": 78,
-        "documentorienteddatabase": 79,
-        "clouddatabase": 74,
-        "couchbaseserver": 76
-      },
-      {
-        "date": "1772789013.428",
-        "formattedTime": "Mar 6, 26",
-        "nosql": 72,
-        "documentorienteddatabase": 71,
-        "clouddatabase": 70,
-        "couchbaseserver": 75
-      },
-      {
-        "date": "1773393813.428",
-        "formattedTime": "Mar 13, 26",
-        "nosql": 76,
-        "documentorienteddatabase": 75,
-        "clouddatabase": 71,
-        "couchbaseserver": 74
-      },
-      {
-        "date": "1773998613.428",
-        "formattedTime": "Mar 20, 26",
-        "nosql": 76,
-        "documentorienteddatabase": 70,
-        "clouddatabase": 75,
-        "couchbaseserver": 77
-      },
-      {
-        "date": "1774603413.428",
-        "formattedTime": "Mar 27, 26",
-        "nosql": 68,
-        "documentorienteddatabase": 72,
-        "clouddatabase": 69,
-        "couchbaseserver": 72
-      },
-      {
-        "date": "1775208213.428",
-        "formattedTime": "Apr 3, 26",
-        "nosql": 68,
-        "documentorienteddatabase": 69,
-        "clouddatabase": 67,
-        "couchbaseserver": 66
-      },
-      {
-        "date": "1775813013.428",
-        "formattedTime": "Apr 10, 26",
-        "nosql": 60,
-        "documentorienteddatabase": 65,
-        "clouddatabase": 65,
-        "couchbaseserver": 65
-      },
-      {
-        "date": "1776417813.428",
-        "formattedTime": "Apr 17, 26",
-        "nosql": 57,
-        "documentorienteddatabase": 60,
-        "clouddatabase": 59,
-        "couchbaseserver": 57
-      },
-      {
-        "date": "1777022613.428",
-        "formattedTime": "Apr 24, 26",
-        "nosql": 62,
-        "documentorienteddatabase": 60,
-        "clouddatabase": 54,
-        "couchbaseserver": 59
-      },
-      {
-        "date": "1777627413.428",
-        "formattedTime": "May 1, 26",
-        "nosql": 54,
-        "documentorienteddatabase": 56,
-        "clouddatabase": 49,
-        "couchbaseserver": 51
-      },
-      {
-        "date": "1778232213.428",
-        "formattedTime": "May 8, 26",
-        "nosql": 51,
-        "documentorienteddatabase": 51,
-        "clouddatabase": 48,
-        "couchbaseserver": 48
-      },
-      {
-        "date": "1778837013.428",
-        "formattedTime": "May 15, 26",
-        "nosql": 47,
-        "documentorienteddatabase": 50,
-        "clouddatabase": 43,
-        "couchbaseserver": 47
-      },
-      {
-        "date": "1779441813.428",
-        "formattedTime": "May 22, 26",
-        "nosql": 46,
-        "documentorienteddatabase": 45,
-        "clouddatabase": 41,
-        "couchbaseserver": 40
-      },
-      {
-        "date": "1780046613.428",
-        "formattedTime": "May 29, 26",
-        "nosql": 43,
-        "documentorienteddatabase": 40,
-        "clouddatabase": 35,
-        "couchbaseserver": 37
-      },
-      {
-        "date": "1780651413.428",
-        "formattedTime": "Jun 5, 26",
-        "nosql": 40,
-        "documentorienteddatabase": 36,
+        "nosql": 37,
+        "documentorienteddatabase": 43,
         "clouddatabase": 38,
         "couchbaseserver": 40
       },
       {
-        "date": "1781256213.428",
-        "formattedTime": "Jun 12, 26",
-        "nosql": 33,
-        "documentorienteddatabase": 40,
-        "clouddatabase": 40,
-        "couchbaseserver": 34
+        "date": "1766174728.603",
+        "formattedTime": "Dec 19, 25",
+        "nosql": 46,
+        "documentorienteddatabase": 49,
+        "clouddatabase": 45,
+        "couchbaseserver": 43
       },
       {
-        "date": "1781861013.428",
-        "formattedTime": "Jun 19, 26",
-        "nosql": 37,
-        "documentorienteddatabase": 34,
-        "clouddatabase": 32,
-        "couchbaseserver": 31
+        "date": "1766779528.603",
+        "formattedTime": "Dec 26, 25",
+        "nosql": 52,
+        "documentorienteddatabase": 52,
+        "clouddatabase": 45,
+        "couchbaseserver": 50
       },
       {
-        "date": "1782465813.428",
-        "formattedTime": "Jun 26, 26",
-        "nosql": 32,
-        "documentorienteddatabase": 31,
-        "clouddatabase": 34,
-        "couchbaseserver": 34
-      },
-      {
-        "date": "1783070613.428",
-        "formattedTime": "Jul 3, 26",
-        "nosql": 38,
-        "documentorienteddatabase": 41,
-        "clouddatabase": 40,
-        "couchbaseserver": 40
-      },
-      {
-        "date": "1783675413.428",
-        "formattedTime": "Jul 10, 26",
-        "nosql": 37,
-        "documentorienteddatabase": 42,
-        "clouddatabase": 41,
-        "couchbaseserver": 34
-      },
-      {
-        "date": "1784280213.428",
-        "formattedTime": "Jul 17, 26",
-        "nosql": 42,
-        "documentorienteddatabase": 44,
-        "clouddatabase": 42,
-        "couchbaseserver": 40
-      },
-      {
-        "date": "1784885013.428",
-        "formattedTime": "Jul 24, 26",
-        "nosql": 44,
-        "documentorienteddatabase": 47,
-        "clouddatabase": 46,
-        "couchbaseserver": 45
-      },
-      {
-        "date": "1785489813.428",
-        "formattedTime": "Jul 31, 26",
-        "nosql": 45,
-        "documentorienteddatabase": 48,
-        "clouddatabase": 49,
-        "couchbaseserver": 41
-      },
-      {
-        "date": "1786094613.428",
-        "formattedTime": "Aug 7, 26",
-        "nosql": 53,
-        "documentorienteddatabase": 51,
-        "clouddatabase": 46,
+        "date": "1767384328.603",
+        "formattedTime": "Jan 2, 26",
+        "nosql": 52,
+        "documentorienteddatabase": 55,
+        "clouddatabase": 54,
         "couchbaseserver": 53
       },
       {
-        "date": "1786699413.428",
-        "formattedTime": "Aug 14, 26",
-        "nosql": 57,
-        "documentorienteddatabase": 57,
+        "date": "1767989128.603",
+        "formattedTime": "Jan 9, 26",
+        "nosql": 56,
+        "documentorienteddatabase": 51,
         "clouddatabase": 57,
-        "couchbaseserver": 57
+        "couchbaseserver": 52
       },
       {
-        "date": "1787304213.428",
-        "formattedTime": "Aug 21, 26",
-        "nosql": 63,
-        "documentorienteddatabase": 58,
-        "clouddatabase": 54,
-        "couchbaseserver": 60
+        "date": "1768593928.603",
+        "formattedTime": "Jan 16, 26",
+        "nosql": 61,
+        "documentorienteddatabase": 57,
+        "clouddatabase": 63,
+        "couchbaseserver": 64
       },
       {
-        "date": "1787909013.428",
-        "formattedTime": "Aug 28, 26",
+        "date": "1769198728.603",
+        "formattedTime": "Jan 23, 26",
         "nosql": 65,
+        "documentorienteddatabase": 68,
+        "clouddatabase": 68,
+        "couchbaseserver": 63
+      },
+      {
+        "date": "1769803528.603",
+        "formattedTime": "Jan 30, 26",
+        "nosql": 70,
+        "documentorienteddatabase": 71,
+        "clouddatabase": 66,
+        "couchbaseserver": 67
+      },
+      {
+        "date": "1770408328.603",
+        "formattedTime": "Feb 6, 26",
+        "nosql": 71,
+        "documentorienteddatabase": 68,
+        "clouddatabase": 72,
+        "couchbaseserver": 74
+      },
+      {
+        "date": "1771013128.603",
+        "formattedTime": "Feb 13, 26",
+        "nosql": 69,
+        "documentorienteddatabase": 68,
+        "clouddatabase": 70,
+        "couchbaseserver": 73
+      },
+      {
+        "date": "1771617928.603",
+        "formattedTime": "Feb 20, 26",
+        "nosql": 76,
+        "documentorienteddatabase": 73,
+        "clouddatabase": 74,
+        "couchbaseserver": 73
+      },
+      {
+        "date": "1772222728.603",
+        "formattedTime": "Feb 27, 26",
+        "nosql": 77,
+        "documentorienteddatabase": 80,
+        "clouddatabase": 74,
+        "couchbaseserver": 77
+      },
+      {
+        "date": "1772827528.603",
+        "formattedTime": "Mar 6, 26",
+        "nosql": 72,
+        "documentorienteddatabase": 76,
+        "clouddatabase": 76,
+        "couchbaseserver": 73
+      },
+      {
+        "date": "1773432328.603",
+        "formattedTime": "Mar 13, 26",
+        "nosql": 79,
+        "documentorienteddatabase": 76,
+        "clouddatabase": 77,
+        "couchbaseserver": 71
+      },
+      {
+        "date": "1774037128.603",
+        "formattedTime": "Mar 20, 26",
+        "nosql": 70,
+        "documentorienteddatabase": 71,
+        "clouddatabase": 68,
+        "couchbaseserver": 68
+      },
+      {
+        "date": "1774641928.603",
+        "formattedTime": "Mar 27, 26",
+        "nosql": 73,
+        "documentorienteddatabase": 68,
+        "clouddatabase": 71,
+        "couchbaseserver": 67
+      },
+      {
+        "date": "1775246728.603",
+        "formattedTime": "Apr 3, 26",
+        "nosql": 70,
+        "documentorienteddatabase": 70,
+        "clouddatabase": 68,
+        "couchbaseserver": 72
+      },
+      {
+        "date": "1775851528.603",
+        "formattedTime": "Apr 10, 26",
+        "nosql": 67,
+        "documentorienteddatabase": 60,
+        "clouddatabase": 62,
+        "couchbaseserver": 61
+      },
+      {
+        "date": "1776456328.603",
+        "formattedTime": "Apr 17, 26",
+        "nosql": 61,
+        "documentorienteddatabase": 64,
+        "clouddatabase": 61,
+        "couchbaseserver": 63
+      },
+      {
+        "date": "1777061128.603",
+        "formattedTime": "Apr 24, 26",
+        "nosql": 61,
         "documentorienteddatabase": 59,
-        "clouddatabase": 60,
+        "clouddatabase": 58,
+        "couchbaseserver": 55
+      },
+      {
+        "date": "1777665928.603",
+        "formattedTime": "May 1, 26",
+        "nosql": 55,
+        "documentorienteddatabase": 52,
+        "clouddatabase": 57,
+        "couchbaseserver": 56
+      },
+      {
+        "date": "1778270728.603",
+        "formattedTime": "May 8, 26",
+        "nosql": 47,
+        "documentorienteddatabase": 50,
+        "clouddatabase": 46,
+        "couchbaseserver": 47
+      },
+      {
+        "date": "1778875528.603",
+        "formattedTime": "May 15, 26",
+        "nosql": 49,
+        "documentorienteddatabase": 49,
+        "clouddatabase": 42,
+        "couchbaseserver": 42
+      },
+      {
+        "date": "1779480328.603",
+        "formattedTime": "May 22, 26",
+        "nosql": 39,
+        "documentorienteddatabase": 47,
+        "clouddatabase": 43,
+        "couchbaseserver": 47
+      },
+      {
+        "date": "1780085128.603",
+        "formattedTime": "May 29, 26",
+        "nosql": 41,
+        "documentorienteddatabase": 39,
+        "clouddatabase": 38,
+        "couchbaseserver": 42
+      },
+      {
+        "date": "1780689928.603",
+        "formattedTime": "Jun 5, 26",
+        "nosql": 37,
+        "documentorienteddatabase": 38,
+        "clouddatabase": 37,
+        "couchbaseserver": 39
+      },
+      {
+        "date": "1781294728.603",
+        "formattedTime": "Jun 12, 26",
+        "nosql": 35,
+        "documentorienteddatabase": 38,
+        "clouddatabase": 36,
+        "couchbaseserver": 37
+      },
+      {
+        "date": "1781899528.603",
+        "formattedTime": "Jun 19, 26",
+        "nosql": 37,
+        "documentorienteddatabase": 31,
+        "clouddatabase": 33,
+        "couchbaseserver": 35
+      },
+      {
+        "date": "1782504328.603",
+        "formattedTime": "Jun 26, 26",
+        "nosql": 33,
+        "documentorienteddatabase": 40,
+        "clouddatabase": 37,
+        "couchbaseserver": 32
+      },
+      {
+        "date": "1783109128.603",
+        "formattedTime": "Jul 3, 26",
+        "nosql": 35,
+        "documentorienteddatabase": 38,
+        "clouddatabase": 36,
+        "couchbaseserver": 31
+      },
+      {
+        "date": "1783713928.603",
+        "formattedTime": "Jul 10, 26",
+        "nosql": 37,
+        "documentorienteddatabase": 41,
+        "clouddatabase": 37,
+        "couchbaseserver": 40
+      },
+      {
+        "date": "1784318728.603",
+        "formattedTime": "Jul 17, 26",
+        "nosql": 39,
+        "documentorienteddatabase": 36,
+        "clouddatabase": 36,
+        "couchbaseserver": 44
+      },
+      {
+        "date": "1784923528.603",
+        "formattedTime": "Jul 24, 26",
+        "nosql": 44,
+        "documentorienteddatabase": 47,
+        "clouddatabase": 40,
+        "couchbaseserver": 41
+      },
+      {
+        "date": "1785528328.603",
+        "formattedTime": "Jul 31, 26",
+        "nosql": 45,
+        "documentorienteddatabase": 44,
+        "clouddatabase": 43,
+        "couchbaseserver": 44
+      },
+      {
+        "date": "1786133128.603",
+        "formattedTime": "Aug 7, 26",
+        "nosql": 48,
+        "documentorienteddatabase": 46,
+        "clouddatabase": 50,
+        "couchbaseserver": 50
+      },
+      {
+        "date": "1786737928.603",
+        "formattedTime": "Aug 14, 26",
+        "nosql": 55,
+        "documentorienteddatabase": 50,
+        "clouddatabase": 50,
         "couchbaseserver": 58
       },
       {
-        "date": "1788513813.428",
+        "date": "1787342728.603",
+        "formattedTime": "Aug 21, 26",
+        "nosql": 58,
+        "documentorienteddatabase": 55,
+        "clouddatabase": 56,
+        "couchbaseserver": 55
+      },
+      {
+        "date": "1787947528.603",
+        "formattedTime": "Aug 28, 26",
+        "nosql": 58,
+        "documentorienteddatabase": 61,
+        "clouddatabase": 60,
+        "couchbaseserver": 62
+      },
+      {
+        "date": "1788552328.603",
         "formattedTime": "Sep 4, 26",
-        "nosql": 62,
+        "nosql": 60,
         "documentorienteddatabase": 66,
         "clouddatabase": 61,
         "couchbaseserver": 68
       },
       {
-        "date": "1789118613.428",
+        "date": "1789157128.603",
         "formattedTime": "Sep 11, 26",
-        "nosql": 68,
-        "documentorienteddatabase": 70,
-        "clouddatabase": 65,
-        "couchbaseserver": 68
+        "nosql": 69,
+        "documentorienteddatabase": 66,
+        "clouddatabase": 69,
+        "couchbaseserver": 64
       },
       {
-        "date": "1789723413.428",
+        "date": "1789761928.603",
         "formattedTime": "Sep 18, 26",
         "nosql": 76,
-        "documentorienteddatabase": 74,
-        "clouddatabase": 74,
-        "couchbaseserver": 71
+        "documentorienteddatabase": 67,
+        "clouddatabase": 73,
+        "couchbaseserver": 74
       },
       {
-        "date": "1790328213.428",
+        "date": "1790366728.603",
         "formattedTime": "Sep 25, 26",
         "nosql": 74,
-        "documentorienteddatabase": 72,
-        "clouddatabase": 70,
-        "couchbaseserver": 68
-      },
-      {
-        "date": "1790933013.428",
-        "formattedTime": "Oct 2, 26",
-        "nosql": 73,
-        "documentorienteddatabase": 73,
-        "clouddatabase": 72,
-        "couchbaseserver": 79
-      },
-      {
-        "date": "1791537813.428",
-        "formattedTime": "Oct 9, 26",
-        "nosql": 75,
-        "documentorienteddatabase": 72,
-        "clouddatabase": 72,
-        "couchbaseserver": 72
-      },
-      {
-        "date": "1792142613.428",
-        "formattedTime": "Oct 16, 26",
-        "nosql": 75,
-        "documentorienteddatabase": 78,
+        "documentorienteddatabase": 76,
         "clouddatabase": 75,
         "couchbaseserver": 73
       },
       {
-        "date": "1792747413.428",
-        "formattedTime": "Oct 23, 26",
-        "nosql": 78,
-        "documentorienteddatabase": 78,
+        "date": "1790971528.603",
+        "formattedTime": "Oct 2, 26",
+        "nosql": 71,
+        "documentorienteddatabase": 70,
         "clouddatabase": 70,
-        "couchbaseserver": 77
-      },
-      {
-        "date": "1793352213.428",
-        "formattedTime": "Oct 30, 26",
-        "nosql": 68,
-        "documentorienteddatabase": 71,
-        "clouddatabase": 72,
         "couchbaseserver": 71
       },
       {
-        "date": "1793957013.428",
-        "formattedTime": "Nov 6, 26",
-        "nosql": 70,
-        "documentorienteddatabase": 68,
-        "clouddatabase": 72,
-        "couchbaseserver": 66
-      },
-      {
-        "date": "1794561813.428",
-        "formattedTime": "Nov 13, 26",
+        "date": "1791576328.603",
+        "formattedTime": "Oct 9, 26",
         "nosql": 71,
-        "documentorienteddatabase": 65,
-        "clouddatabase": 69,
-        "couchbaseserver": 66
+        "documentorienteddatabase": 80,
+        "clouddatabase": 71,
+        "couchbaseserver": 73
       },
       {
-        "date": "1795166613.428",
+        "date": "1792181128.603",
+        "formattedTime": "Oct 16, 26",
+        "nosql": 79,
+        "documentorienteddatabase": 74,
+        "clouddatabase": 71,
+        "couchbaseserver": 70
+      },
+      {
+        "date": "1792785928.603",
+        "formattedTime": "Oct 23, 26",
+        "nosql": 75,
+        "documentorienteddatabase": 71,
+        "clouddatabase": 77,
+        "couchbaseserver": 74
+      },
+      {
+        "date": "1793390728.603",
+        "formattedTime": "Oct 30, 26",
+        "nosql": 76,
+        "documentorienteddatabase": 70,
+        "clouddatabase": 74,
+        "couchbaseserver": 77
+      },
+      {
+        "date": "1793995528.603",
+        "formattedTime": "Nov 6, 26",
+        "nosql": 66,
+        "documentorienteddatabase": 67,
+        "clouddatabase": 71,
+        "couchbaseserver": 68
+      },
+      {
+        "date": "1794600328.603",
+        "formattedTime": "Nov 13, 26",
+        "nosql": 68,
+        "documentorienteddatabase": 69,
+        "clouddatabase": 66,
+        "couchbaseserver": 71
+      },
+      {
+        "date": "1795205128.603",
         "formattedTime": "Nov 20, 26",
-        "nosql": 65,
-        "documentorienteddatabase": 66,
-        "clouddatabase": 60,
-        "couchbaseserver": 64
-      },
-      {
-        "date": "1795771413.428",
-        "formattedTime": "Nov 27, 26",
         "nosql": 64,
-        "documentorienteddatabase": 61,
-        "clouddatabase": 58,
-        "couchbaseserver": 62
+        "documentorienteddatabase": 64,
+        "clouddatabase": 62,
+        "couchbaseserver": 58
       },
       {
-        "date": "1796376213.428",
+        "date": "1795809928.603",
+        "formattedTime": "Nov 27, 26",
+        "nosql": 57,
+        "documentorienteddatabase": 55,
+        "clouddatabase": 56,
+        "couchbaseserver": 60
+      },
+      {
+        "date": "1796414728.603",
         "formattedTime": "Dec 4, 26",
-        "nosql": 55,
-        "documentorienteddatabase": 52,
-        "clouddatabase": 50,
-        "couchbaseserver": 57
+        "nosql": 54,
+        "documentorienteddatabase": 54,
+        "clouddatabase": 59,
+        "couchbaseserver": 52
       }
     ],
     "summary": {
-      "avgInterest": 59,
-      "peakInterest": 78,
-      "currentInterest": 55,
+      "avgInterest": 58,
+      "peakInterest": 79,
+      "currentInterest": 54,
       "trendDirection": "down"
     },
     "dataSource": "mock",
@@ -1648,9 +1656,9 @@
           }
         ],
         "summary": {
-          "avgInterest": 59,
-          "peakInterest": 78,
-          "currentInterest": 55,
+          "avgInterest": 58,
+          "peakInterest": 79,
+          "currentInterest": 54,
           "trendDirection": "down"
         }
       },
@@ -1713,8 +1721,8 @@
         ],
         "summary": {
           "avgInterest": 58,
-          "peakInterest": 79,
-          "currentInterest": 52,
+          "peakInterest": 80,
+          "currentInterest": 54,
           "trendDirection": "down"
         }
       },
@@ -1777,9 +1785,9 @@
         ],
         "summary": {
           "avgInterest": 57,
-          "peakInterest": 76,
-          "currentInterest": 50,
-          "trendDirection": "down"
+          "peakInterest": 77,
+          "currentInterest": 59,
+          "trendDirection": "up"
         }
       },
       "couchbaseserver": {
@@ -1841,8 +1849,8 @@
         ],
         "summary": {
           "avgInterest": 58,
-          "peakInterest": 79,
-          "currentInterest": 57,
+          "peakInterest": 77,
+          "currentInterest": 52,
           "trendDirection": "down"
         }
       }
@@ -1859,15 +1867,15 @@
     },
     "searchTrends": [],
     "noResultsPercentage": 0,
-    "lastUpdated": "2026-12-04T09:23:34.043Z"
+    "lastUpdated": "2026-12-04T20:05:29.120Z"
   },
   "insights": {
     "contentGaps": [],
     "performanceNotes": [],
     "aiInsights": {
-      "duplicates": "## Duplicate Analysis\n\nBased on the provided data, there are no recent Jira tickets to analyze for potential duplicates.\n\n### Conclusion\n- **No Duplicates Found**: Since there are no recent issues listed, there are no potential duplicates to identify.\n\nFor future analysis, please ensure that the data includes recent issues for a comprehensive review.",
-      "traffic": "### Summary\n\n1. **Overall Traffic State**: The web traffic metrics are trending down, as indicated by a significant decrease in daily page views after a peak on November 5, 2026.\n2. **Performance Assessment**: The current traffic level is concerning due to the declining trend and the sharp drop in average session duration by 34.9%.\n\n### Recommendations\n\n- **Enhance Content Engagement**: Focus on improving the quality and relevance of content on high-traffic pages, such as `/server/current/release-notes/relnotes.html`, which has the highest average time spent. This can help retain visitors and reduce bounce rates.\n- **Optimize Traffic Sources**: Since 82% of traffic comes from referrals, explore partnerships or campaigns to diversify traffic sources, particularly increasing organic search visibility.\n- **Analyze User Behavior**: Conduct a deeper analysis of user behavior on days with traffic spikes to replicate successful strategies and understand the causes of traffic drops.",
-      "jira": "## Insights\n\n### 1. Ticket Creation vs Resolution Trends\n- **Current Month**: 0 tickets opened, 3 resolved.\n- **Previous Month**: 0 tickets opened, 1 resolved.\n- **Trend**: No new tickets are being opened, but resolution has increased from 1 to 3 tickets.\n\n**Recommendation**: \n- Continue focusing on resolving existing tickets to reduce backlog, especially given the absence of new ticket creation.\n\n### 2. Velocity Patterns and Sprint Health\n- **Velocity Trend**: No data provided.\n- **Sprint Health**: Cannot be assessed due to lack of velocity data.\n\n**Recommendation**:\n- Track and analyze velocity data to better understand sprint health and adjust team capacity accordingly.\n\n### 3. Resolution Time Trends\n- **Average Resolution Time**: 310.69 days.\n- **Trend**: Resolution time is significantly high, indicating potential process inefficiencies.\n\n**Recommendation**:\n- Implement regular reviews of long-standing issues to identify blockers and expedite resolutions.\n- Consider workflow automation or additional resources to improve resolution times.\n\n### 4. Burn Rate Analysis and Sustainability\n- **Current Burn Rate**: 0\n- **Previous Month Burn Rate**: 0\n- **Trend**: No active work is being tracked, indicating potential underutilization of resources.\n\n**Recommendation**:\n- Re-evaluate current workload assignments and ensure active tracking of work to better understand resource utilization.\n\n### 5. Priority Distribution and Critical Issues\n- **Open Issues**: 35 total\n  - Major: 29\n  - Medium: 2\n  - Minor: 2\n  - Test Blocker: 2\n- **Critical Issues**: High number of Major priority issues.\n\n**Recommendation**:\n- Prioritize resolution of Major issues to prevent potential escalation.\n- Conduct a triage session to reassess priorities and redistribute workload if necessary.\n\n### 6. Overall Team Capacity and Workload Balance\n- **Capacity**: Appears underutilized given the 0 burn rate and lack of new ticket creation.\n- **Workload Balance**: Imbalance suggested by high average resolution times and backlog of Major issues.\n\n**Recommendation**:\n- Reassess team roles and responsibilities to ensure balanced workload distribution.\n- Consider cross-training team members to increase flexibility and capacity.\n\n## Overall Recommendations\n- **Process Efficiency**: Implement regular backlog grooming sessions and establish clear SLAs for ticket resolution.\n- **Resource Allocation**: Increase focus on resolving Major issues and utilize underutilized capacity for backlog reduction.\n- **Monitoring and Reporting**: Enhance tracking of velocity and burn rate metrics to better inform resource planning and sprint health assessments."
+      "duplicates": "# Jira Ticket Analysis\n\n## Overview\nThe analysis was conducted to identify potential duplicate Jira tickets based on the following criteria:\n- Similar titles or summaries\n- Same issue type and priority\n- Similar components or labels\n- Descriptions that might indicate the same underlying problem\n\n## Findings\n- **No Duplicates Found**: Based on the provided data, there are no recent issues to analyze. Therefore, no potential duplicates were identified.\n\n## Recommendations\n- Ensure that future data submissions include recent issues for a comprehensive analysis.\n- Implement a consistent naming convention and tagging system in Jira to facilitate easier identification of duplicates in the future.\n\n## Conclusion\nCurrently, there are no actionable insights due to the absence of recent issues. Please provide updated data for further analysis.",
+      "traffic": "### Web Traffic Summary\n\n- **Overall Traffic State**: The web traffic metrics are trending downwards, as indicated by the significant drop in daily page views after a peak on November 5, 2026, and a declining trend in average session duration.\n- **Performance Assessment**: The current traffic level is concerning due to the sharp decline in daily views and the reduced average session duration, suggesting a need for immediate attention to improve engagement.\n\n### Recommendations\n\n- **Content Optimization**: Focus on optimizing content for pages with higher engagement times, such as the \"release notes\" and \"security\" pages, to increase user retention and session duration.\n- **Traffic Source Diversification**: Increase efforts in organic search optimization and direct marketing strategies to reduce over-reliance on referral traffic, which currently constitutes 82% of sessions.\n- **Engagement Strategies**: Implement interactive elements or updated content on pages with declining views to re-engage users and extend session durations.",
+      "jira": "## Insights\n\n### 1. Ticket Creation vs Resolution Trends\n- **Current Month**: 0 tickets opened, 3 resolved.\n- **Previous Month**: 0 tickets opened, 1 resolved.\n- **Insight**: The team is resolving more tickets than are being opened, suggesting a backlog reduction.\n\n### 2. Velocity Patterns and Sprint Health\n- **Velocity Trend**: No data provided.\n- **Insight**: Lack of velocity data makes it difficult to assess sprint health. Consider tracking story points completed per sprint for better insights.\n\n### 3. Resolution Time Trends\n- **Average Resolution Time**: 310.69 days.\n- **Insight**: Extremely high resolution time indicates inefficiencies. This trend is likely worsening given the data.\n\n### 4. Burn Rate Analysis and Sustainability\n- **Current Burn Rate**: 0\n- **Previous Month Burn Rate**: 0\n- **Insight**: A burn rate of 0 suggests no active work on tickets, which may indicate resource allocation issues or a need for process reevaluation.\n\n### 5. Priority Distribution and Critical Issues\n- **Open Issues by Priority**:\n  - Major: 29\n  - Medium: 2\n  - Minor: 2\n  - Test Blocker: 2\n- **Insight**: High number of Major priority issues (29) suggests a need for focused attention on critical tasks.\n\n### 6. Overall Team Capacity and Workload Balance\n- **Insight**: Current workload appears unbalanced with a high number of unresolved Major issues. Team capacity may be misaligned with priorities.\n\n## Recommendations\n\n1. **Improve Resolution Time**:\n   - Analyze bottlenecks in the resolution process.\n   - Implement regular reviews to expedite issue resolution.\n\n2. **Enhance Velocity Tracking**:\n   - Start tracking story points and completed tasks per sprint.\n   - Use this data to assess team performance and adjust sprint goals.\n\n3. **Address Major Priority Issues**:\n   - Prioritize Major issues to reduce backlog.\n   - Allocate dedicated resources to tackle high-priority tasks.\n\n4. **Increase Burn Rate**:\n   - Reevaluate team allocation and task assignments.\n   - Ensure active engagement on open issues to improve burn rate.\n\n5. **Capacity Planning**:\n   - Conduct a capacity planning session to better align resources with workload.\n   - Consider hiring or reallocating resources to manage high-priority tasks effectively.\n\nBy focusing on these areas, the team can improve efficiency, reduce backlog, and better manage workload."
     }
   }
 }
